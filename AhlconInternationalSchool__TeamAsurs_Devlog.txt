@@ -1,0 +1,562 @@
+#  DEV LOG #1
+
+# MEMENTO VIVERE
+
+## Inspired by the philosophy of Memento Mori
+
+---
+
+##  Hello Everyone!
+
+We are a team of three Class XI students taking part in our school's game development competition.
+
+When we first found out that the theme of the competition was **Memento Mori** — *"Remember that you must die"* — our first thought was probably the same as everyone else's:
+
+"Should we make a game about death?"
+
+We spent a lot of time discussing different ideas. Eventually, we realized that **Memento Mori is not only about death.**
+
+It is also about remembering that life is limited.
+
+And because life is limited, the small moments we usually ignore can become the most meaningful ones.
+
+That idea became the foundation of our game.
+
+# MEMENTO VIVERE
+
+## Remember to Live.
+
+Instead of making a game focused only on death, we wanted to create a story about someone looking back at life and finally understanding what truly mattered.
+
+---
+
+#  The Idea
+
+Imagine waking up in a beautiful, peaceful place.
+
+The wind is calm.
+
+The flowers move gently.
+
+Everything feels strangely familiar.
+
+Then someone tells you:
+
+> "You have already died."
+
+That is where our story begins.
+
+The protagonist wakes up in a mysterious world with no memory of how he got there. Waiting for him is a silent figure known as **The Lantern Bearer**.
+
+He is not Death.
+
+He is not a god.
+
+He is simply a guide who helps lost souls through their final journey.
+
+The lantern he carries does not illuminate the road ahead.
+
+Instead, it reveals forgotten memories.
+
+The Lantern Bearer tells the protagonist that although his body has already died, his mind will remain conscious for **seven final minutes**.
+
+Seven minutes to remember.
+
+Seven minutes to understand.
+
+Seven minutes before everything fades away.
+
+---
+
+#  The Story
+
+The protagonist's memories have been scattered throughout this strange world.
+
+To recover them, he must explore different locations and help the people he meets along the way.
+
+The world itself feels familiar, but incomplete.
+
+The people seem like strangers, yet something about them feels familiar.
+
+The places feel like fragments of memories from a dream.
+
+As the protagonist continues his journey, he slowly begins to realize that the world around him may be connected to his own life.
+
+Every quest he completes brings him one step closer to remembering who he was.
+
+And eventually, to accepting what happened to him.
+
+---
+
+#  Gameplay
+
+Memento Vivere is a 2D top-down RPG focused on exploration, interaction, quests, and storytelling.
+
+The game is not about defeating powerful enemies or collecting the strongest weapons.
+
+Instead, the player helps the people living in this mysterious world.
+
+Some of the planned quests include:
+
+-> Restoring a forgotten garden
+
+-> Repairing an abandoned forge
+
+-> Lighting lanterns throughout a dark village
+
+-> Helping a musician remember his final melody
+
+-> Repairing a broken bridge
+
+-> Helping a lonely dog waiting for its owner
+
+-> Guiding wandering souls across a river
+
+and many more for you to discover......
+
+Every completed quest rewards the player with a Memory Fragment.
+
+These fragments slowly reveal the life of the protagonist.
+
+---
+
+#  The Memories
+
+At first, the memories seem completely ordinary.
+
+Playing with childhood friends.
+
+Learning to ride a bicycle.
+
+Helping his parents.
+
+Watching the sunset.
+
+Sharing meals with his family.
+
+Laughing during rainy days.
+
+Spending time with someone special.
+
+There are no grand achievements.
+
+No legendary battles.
+
+No huge victories.
+
+Just small moments.
+
+And that is the point.
+
+As the memories return, the protagonist begins to understand that the moments he once considered ordinary were actually some of the most important moments of his life.
+
+The things he remembers most are not money, awards, or success.
+
+They are the people he loved.
+
+The conversations he had.
+
+The time he spent with others.
+
+The moments he never realized he would one day miss.
+
+---
+
+#  The Characters
+
+One of the parts we have enjoyed the most is designing the NPCs.
+
+Each character represents a different emotion, value, or part of life.
+
+ The Gardener — Love and Care
+
+ The Blacksmith — Perseverance
+
+ The Musician — Joy
+
+ The Ferryman — Acceptance
+
+ The Child — Innocence
+
+ The Innkeeper — Kindness
+
+ The Village Elder — Wisdom
+
+ The Watchmaker — Time and Regret
+
+ The Tailor — Healing
+
+ The Librarian — Identity
+
+ The Painter — Perspective
+
+ The Fisherman — Patience
+
+ The Bell Keeper — Hope
+
+ The Shepherd — Responsibility
+
+The Lantern Bearer — The Soul Guider
+
+At first, these characters may seem unrelated.
+
+However, each of their stories slowly connects to the protagonist's own journey.
+
+The more the protagonist helps them, the more he begins to understand himself.
+
+In a way, helping others becomes part of his own healing.
+
+---
+
+#  Art Style
+
+We chose a retro pixel-art style because it fits the nostalgic feeling of the story.
+
+Pixel art also allows us to create a world that feels simple but expressive.
+
+Our visual direction focuses on:
+
+* Soft lighting
+* Warm environments
+* Peaceful locations
+* Detailed pixel-art surroundings
+* A nostalgic atmosphere
+
+We want the environment to tell part of the story without always needing dialogue to explain everything.
+
+---
+
+#  Music & Atmosphere
+
+The atmosphere is a very important part of our game.
+
+We want the soundtrack to focus on:
+
+ ->Gentle strings
+
+-> Ambient nature sounds
+
+The game is not meant to make the player feel rushed.
+
+We want players to slow down, explore, and pay attention to the world around them.
+
+---
+
+#  The Ending
+
+Near the end of the game, the protagonist finally remembers what happened during his final moments.
+
+But instead of focusing on fear, the ending focuses on gratitude.
+
+He finally understands that life was never about being perfect.
+
+It was about the people who were there.
+
+The moments that seemed insignificant.
+
+The time he spent with the people he loved.
+
+Before everything fades away, The Lantern Bearer asks one final question:
+
+> "If you were given another life... what would you do differently?"
+
+The screen fades to black.
+
+For a few seconds, there is silence.
+
+Then the words appear:
+
+> Memento Mori.
+>
+> Remember that you must die.
+
+After a moment, another message appears:
+
+> Memento Vivere.
+>
+> Remember to Live.
+
+---
+
+#  Why We Made This Game
+
+While brainstorming, we noticed that many games focus on defeating enemies, becoming stronger, or saving the world.
+
+We wanted to try something different.
+
+Something quieter.
+
+Something more personal.
+
+As students, we often spend our time thinking about exams, marks, competitions, and the future.
+
+Sometimes, we forget to appreciate the present.
+
+That is one of the main reasons we wanted to make this game.
+
+Through Memento Vivere, we want to remind ourselves — and hopefully the people who play it — that the small moments in life can sometimes become the memories we value the most.
+
+---
+
+# Asset Creation & Inspirations
+
+Creating the visual assets for Memento Vivere has been one of the most enjoyable parts of developing the game.
+
+For our pixel art, we took inspiration from several sources, including online visual references, pixel-art resources, and games with a similar top-down style. One of our major inspirations was **Pokémon Emerald**, especially its use of top-down environments, tile-based maps, colorful locations, and expressive pixel sprites.
+
+We also used online images and other visual references to study things such as:
+
+* Character proportions
+* Color palettes
+* Lighting
+* Environment design
+* Perspective
+* Pixel-art techniques
+
+However, we did not want our game to simply copy the visual style of another game.
+
+Using these references as a starting point, we created, edited, and adapted the visual assets to fit the world and atmosphere of Memento Vivere.
+
+Our team worked on creating and developing:
+
+*  Character sprites
+*  NPC sprites
+*  Environment assets
+*  Buildings and structures
+*  Nature and decorative elements
+*  Map tiles and world elements
+*  Animation frames
+
+Some assets went through multiple versions before we were satisfied with them. We often changed the shapes, colors, details, and proportions to make them fit the style of our game better.
+
+Creating pixel art has also been more challenging than we initially expected. Even a small sprite can take several attempts to get right. A single change in a character's proportions or color palette can completely change how the sprite feels.
+
+This process has taught us that creating game assets is not just about drawing pixels. It is also about understanding how different elements work together to create a consistent visual style.
+
+Our goal is to create a world that is inspired by the games and art styles we admire while developing a visual identity of our own for **Memento Vivere**.
+
+We are still learning and improving our art throughout development, but creating and adapting the game's visual world ourselves has made the project feel much more personal.
+
+> Note: Any external resources or assets directly used in the final game are properly credited.
+
+---
+
+#  Current Progress
+
+##  Completed
+
+✔ Story Concept
+
+✔ Main Theme
+
+✔ Main Storyline
+
+✔ Character Concepts
+
+✔ NPC Personalities
+
+✔ World Planning
+
+✔ Quest Ideas
+
+✔ Ending Concept
+
+---
+
+#  Development Challenges
+
+Since this is our first time developing a complete game, the development process has not always been easy.
+
+We have faced several problems along the way, and solving them has taught us a lot.
+
+##  Animation Challenges
+
+One of our biggest challenges has been creating smooth pixel-art animations.
+
+Some walking animations looked stiff, while others did not transition properly when the player changed direction.
+
+We had to experiment with frame timing, sprite layouts, and animation cycles before getting movement that felt more natural.
+
+We are still improving the animations, but the difference between our first attempts and our current work has been noticeable.
+
+---
+
+##  Programming Challenges
+
+We have also faced several problems while implementing gameplay systems.
+
+Some of the issues we encountered included:
+
+* NPC dialogue triggering incorrectly
+* Quest completion not unlocking Memory Fragments
+* Multiple quests interfering with each other
+* Interaction events not working consistently
+
+We solved many of these problems by reorganizing our scripts and testing each system separately.
+
+Debugging has honestly taken more time than we expected, but it has also helped us understand game development much better.
+
+---
+
+##  Map and Collision Issues
+
+While designing the maps, we discovered several problems.
+
+At one point, the player could walk through trees, get stuck between walls, or move outside the intended map boundaries.
+
+We had to adjust collision layers and redesign certain parts of the maps.
+
+These issues may seem small, but they can completely affect how a game feels while playing.
+
+---
+
+##  Balancing Story and Gameplay
+
+One of the biggest challenges has not been technical.
+
+It has been finding the right balance between gameplay and story.
+
+We want the quests to feel meaningful, but we also do not want the player to feel like they are simply completing tasks to unlock cutscenes.
+
+Too many quests can slow down the story.
+
+Too few quests can make the world feel empty.
+
+We are still working on this balance and trying to make exploration, quests, and storytelling feel connected.
+
+---
+
+#  What We Have Learned
+
+This project has taught us more than just programming and game development.
+
+We have learned how important communication and teamwork are when working on a project together.
+
+We have also learned that development rarely goes exactly as planned.
+
+Sometimes an idea that sounds perfect on paper does not work when implemented.
+
+Sometimes a small bug takes hours to fix.
+
+Sometimes an entire feature has to be redesigned.
+
+But every problem has taught us something new.
+
+Most importantly, we have learned that creating a meaningful game is not only about writing code.
+
+It is about creating an experience that people can remember.
+
+---
+
+#  Roadmap
+
+##  Phase 1 — Planning
+
+* Finalize the story
+* Develop the world concept
+* Design the NPCs
+* Plan the quests
+
+##  Phase 2 — Development 
+
+* Create pixel art
+* Build maps
+* Program gameplay mechanics
+* Add the dialogue system
+* Implement Memory Fragments
+
+##  Phase 3 — Polish
+
+* Add sound effects
+* Create background music
+* Improve animations
+* Playtest the game
+* Fix remaining bugs
+* Prepare the final competition build
+
+---
+
+#  Current Build
+
+Version: v0.1.0 — "The First Memory"
+
+Development Status: Completed (but new ideas come anytime)
+
+Our next major goal is to create the first fully playable version of the game.
+
+This build will allow players to:
+
+* Explore the Memory Village
+* Interact with NPCs
+* Complete their first quests
+* Unlock their first Memory Fragment
+
+There is still a lot of work ahead, but seeing the ideas we started with slowly turn into an actual game has been one of the most exciting parts of this project.
+
+---
+
+#  What's Next?
+
+Our immediate focus is building the first playable version.
+
+We are currently working on:
+
+• Designing the Memory Village
+
+• Creating NPC sprites
+
+• Building the quest system
+
+• Adding dialogue interactions
+
+• Creating memory cutscenes
+
+• Improving the overall atmosphere
+
+There is still a lot left to do.
+
+But every time another part of the game starts working, the project feels a little more real.
+
+---
+
+#  Final Thoughts
+
+This project started with one simple question:
+
+> "What if death wasn't the end of the story?"
+
+That question eventually became an entire world filled with memories, emotions, and characters representing different parts of life.
+
+As three students, this is our first time creating something like this.
+
+We have spent countless hours discussing ideas, changing the story, redesigning characters, and trying to figure out how every small detail can make the experience more meaningful.
+
+We are still learning.
+
+We are still making mistakes.
+
+We are still improving.
+
+But we are also proud of how far the project has come.
+
+If even one player finishes the game and decides to spend a little more time with their family, appreciate a quiet evening, or simply enjoy the present a little more, then we will feel that Memento Vivere has achieved what we wanted it to.
+
+---
+
+#  Final Message
+
+> "One day, everyone dies.
+>
+> What makes life meaningful is how we choose to live before that moment."
+
+# MEMENTO VIVERE
+
+### Remember to Live.
+
+---
+Team Asurs (Ahlcon International School)
+Team Members:- 1. Atharva Goel
+               2. Pawan Gupta
+               3. Saksham Gupta
+
+
